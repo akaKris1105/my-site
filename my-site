@@ -1,0 +1,146 @@
+DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Про мене</title>
+    <style>
+        /* Основні стилі */
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #1a1a1a;
+            color: #e0e0e0;
+            overflow-x: hidden;
+        }
+
+        header {
+            position: relative;
+            text-align: center;
+            padding: 100px 20px 60px;
+            overflow: hidden;
+        }
+
+        header h1 {
+            font-size: 3em;
+            margin: 0;
+            color: #fff;
+            position: relative;
+            z-index: 2;
+        }
+
+        header p {
+            font-size: 1.2em;
+            color: #0d4eff;
+            position: relative;
+            z-index: 2;
+        }
+
+        /* Фонові хвилі */
+        .wave-layer {
+            position: absolute;
+            width: 200%;
+            height: 200%;
+            top: -50%;
+            left: -50%;
+            background: radial-gradient(circle, rgba(13,78,255,0.2) 20%, transparent 70%);
+            animation: wave 12s infinite linear;
+            z-index: 1;
+            opacity: 0.6;
+        }
+
+        .wave-layer:nth-child(2) {
+            animation: wave 20s infinite linear reverse;
+            opacity: 0.4;
+            background: radial-gradient(circle, rgba(13,78,255,0.15) 20%, transparent 70%);
+        }
+
+        .wave-layer:nth-child(3) {
+            animation: wave 25s infinite linear;
+            opacity: 0.3;
+            background: radial-gradient(circle, rgba(13,78,255,0.1) 20%, transparent 70%);
+        }
+
+        @keyframes wave {
+            0% { transform: rotate(0deg) translateX(0); }
+            50% { transform: rotate(180deg) translateX(25px); }
+            100% { transform: rotate(360deg) translateX(0); }
+        }
+
+        section {
+            position: relative;
+            padding: 100px 20px;
+            max-width: 900px;
+            margin: 0 auto;
+            overflow: hidden;
+        }
+
+        section h2 {
+            color: #0d4eff;
+            margin-bottom: 20px;
+            display: inline-block;
+            position: relative;
+            z-index: 2;
+            animation: pulse 2.5s infinite alternate;
+        }
+
+        section p {
+            line-height: 1.6;
+            position: relative;
+            z-index: 2;
+        }
+
+        .section-bg {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(13,78,255,0.1) 20%, transparent 80%);
+            animation: wave 18s infinite linear alternate;
+            z-index: 1;
+        }
+
+        @keyframes pulse {
+            0% { text-shadow: 0 0 5px #0d4eff; }
+            50% { text-shadow: 0 0 25px #0d4eff; }
+            100% { text-shadow: 0 0 5px #0d4eff; }
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px 20px;
+            background-color: #111;
+            color: #888;
+            position: relative;
+        }
+
+    </style>
+</head>
+<body>
+    <header>
+        <div class="wave-layer"></div>
+        <div class="wave-layer"></div>
+        <div class="wave-layer"></div>
+        <h1>Привіт, я Крістіна</h1>
+        <p>Першокурсниця графічного дизайну у коледжі КиМУ</p>
+    </header>
+
+    <section>
+        <div class="section-bg"></div>
+        <h2>Про мене</h2>
+        <p>Я захоплююся дизайном ще з дитинства, експериментую з кольорами, формами та композиціями. Тепер продовжую навчання у коледжі КиМУ, щоб вдосконалювати свої навички і втілювати креативні ідеї в життя.
+Також пишу ще вірші, маю псевдонім Сизокрила</p>
+    </section>
+
+    <section>
+        <div class="section-bg"></div>
+        <h2>Мої інтереси</h2>
+        <p>Окрім графічного дизайну, я починаю вивчати розробку сайтів, щоб мої ідеї оживали не лише на папері чи у Photoshop, а й у веб-просторі. Люблю сучасні технології, мінімалістичні стилі та експерименти з кольорами.</p>
+    </section>
+
+    <footer>
+© 2026 [Aka_kris]. Всі права захищені.
+    </footer>
+</body>
